@@ -5,11 +5,18 @@ Here you will find all the documentation related to the project. Feel free to vi
 
 These are the acts of the meeting we have had to develop the project:
 
-First meeting: [05/11/16 Act](https://drive.google.com/open?id=1R6kBD4JOWz1l2RNoitZY6YDv41_o8-g5Jn2j24mAyus)
-Second meeting: 03/12/16 Act
-Third meeting: 04/12/16 Act
-Fourth meeting: 05/12/16 Act
-Fifth meeting: 06/12/16 Act
-Sixth meeting: 07/12/16 Act
-Seventh meeting: 08/12/16 Act
-Eighth meeting: 09/12/16 Act
+First meeting: [05/11/16 Act](https://drive.google.com/open?id=0B-ZicVKuMxLbVGw2YkFNekkwdU0)
+
+Second meeting: [03/12/16 Act](https://drive.google.com/open?id=0B-ZicVKuMxLbdE5CZTZBRUc1aUk)
+
+Third meeting: [04/12/16 Act](https://drive.google.com/open?id=0B-ZicVKuMxLbQXJ0SXNDbzNRMFE)
+
+Fourth meeting: [05/12/16 Act](https://drive.google.com/open?id=0B-ZicVKuMxLbeVRQU0U4S2NwQTA)
+
+Fifth meeting: [06/12/16 Act](https://drive.google.com/open?id=0B-ZicVKuMxLbUWtfUWNweDByMkU)
+
+Sixth meeting: [07/12/16 Act](https://drive.google.com/open?id=0B-ZicVKuMxLbR1puY3BhTlAxVUU)
+
+Seventh meeting: [08/12/16 Act](https://drive.google.com/open?id=0B-ZicVKuMxLbek9tN2JDenlzbDA)
+
+Eighth meeting: [https://drive.google.com/open?id=0B-ZicVKuMxLbeFFucjZTUnBqbWM](09/12/16 Act)
