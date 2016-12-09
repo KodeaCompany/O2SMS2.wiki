@@ -36,15 +36,22 @@ All the **assumptions** done are summarized here: [Assumptions Document](https:/
 The **specific requirements and analysis** artifacts for each iteration are here:
 
 [Iteration 1 - Requirements and Analysis](https://drive.google.com/open?id=0B4aJWF2Ao8TaMzlyTEVnSlpoR1E)
+
 [Iteration 2 - Requirements and Analysis](https://drive.google.com/open?id=0Bxk82GsEcs-hTjNRd1ZFb2xabkU)
+
 [Iteration 3 - Requirements and Analysis](https://drive.google.com/open?id=0B-ZicVKuMxLbWmdsY1NTdE1ieG8)
+
 [Iteration 4 - Requirements and Analysis](https://drive.google.com/open?id=0B-CN97ik0t3_LWE5X1l1em04dkk)
 
 The **design** for each iteration and the global one to avoid dependencies:
-[Global design](https://drive.google.com/open?id=0B-ZicVKuMxLbaFVtV01XaEcxeTg)7
+[Global design](https://drive.google.com/open?id=0B-ZicVKuMxLbaFVtV01XaEcxeTg)
+
 [Iteration 1 - Design](https://drive.google.com/open?id=0B-ZicVKuMxLbcDRkcWxwN2VZdTQ)
+
 [Iteration 2 - Design](https://drive.google.com/open?id=0B-ZicVKuMxLbYURJeGVwNlNfaHc)
+
 [Iteration 3 - Design](https://drive.google.com/open?id=0B-ZicVKuMxLbY0RMQVBKRXRJQjA)
+
 [Iteration 4 - Design](https://drive.google.com/open?id=0B-ZicVKuMxLbN1JJVlJzU3I2Mnc)
 
 
