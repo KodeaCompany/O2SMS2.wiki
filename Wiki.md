@@ -1,3 +1,4 @@
+#DOCUMENTATION
 Welcome to the Kodea wiki for the project of O2SMS developed for the DGT!
 
 Here you will find all the documentation related to the project. Feel free to visit all the files.
