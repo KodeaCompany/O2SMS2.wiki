@@ -19,22 +19,34 @@ The **implemented processes** are:
 [Software Requirements Analysis Process](https://drive.google.com/open?id=0B-ZicVKuMxLbTlVVNUxfNXltbFE)
 
 ## CONFIGURATION MANAGEMENT
-The **configuration management** can be found here: [Kodea - Configuration Management](https://drive.google.com/open?id=0B-ZicVKuMxLbLThnVV85VzFLbDA)
+The **configuration management** can be found here: 
+
+[Kodea - Configuration Management](https://drive.google.com/open?id=0B-ZicVKuMxLbLThnVV85VzFLbDA)
 
 ## QUALITY MODEL
-The **quality model** that will be follow is: [Claramente Quality Model](https://drive.google.com/open?id=0B-ZicVKuMxLbTXpURVU0N2cyR3c)
+The **quality model** that will be follow is: 
+
+[Claramente Quality Model](https://drive.google.com/open?id=0B-ZicVKuMxLbTXpURVU0N2cyR3c)
 
 # PROJECT DESCRIPTION
-The **project description** is here: [DGT - O2SMS Project](https://drive.google.com/open?id=0B-ZicVKuMxLbLXlmMnlZdHZVcXM)
+The **project description** is here: 
+
+[DGT - O2SMS Project](https://drive.google.com/open?id=0B-ZicVKuMxLbLXlmMnlZdHZVcXM)
 
 ## REQUIREMENTS
-The **general requirements** are analyzed in the following document: [General Requirements](https://drive.google.com/open?id=0B-ZicVKuMxLbM2Vqdnlqd0tqUDQ)
+The **general requirements** are analyzed in the following document: 
+
+[General Requirements](https://drive.google.com/open?id=0B-ZicVKuMxLbM2Vqdnlqd0tqUDQ)
 
 ## UDP
-The **development process** follow in the implementation of the project is: [UDP + Planification](https://drive.google.com/open?id=0B-ZicVKuMxLbOFMxYW1fYjVNSDg)
+The **development process** follow in the implementation of the project is: 
+
+[UDP + Planification](https://drive.google.com/open?id=0B-ZicVKuMxLbOFMxYW1fYjVNSDg)
 
 ## ASSUMPTIONS
-All the **assumptions** done are summarized here: [Assumptions Document](https://drive.google.com/open?id=0B-CN97ik0t3_QUp6amRxN29DdE0)
+All the **assumptions** done are summarized here: 
+
+[Assumptions Document](https://drive.google.com/open?id=0B-CN97ik0t3_QUp6amRxN29DdE0)
  
 ## ARTIFACTS
 ### Requirements and Analysis
@@ -63,9 +75,13 @@ The **design** for each iteration and the global one to avoid dependencies:
 
 
 **NOTE:** A link to the folder where all the files are even in docs so the professor can see all the historical
-changes is linked here: [Complete General Folder Link](https://drive.google.com/open?id=0Bxk82GsEcs-hVzY0aWFBX05peG8)
+changes is linked here: 
 
-The **general** report was generated here and separated by topics: [General Report](https://drive.google.com/open?id=1pEJgLzB0yzLiTVzsyOtLM8XYKWnlmAu56UP-4zt5GGc)
+[Complete General Folder Link](https://drive.google.com/open?id=0Bxk82GsEcs-hVzY0aWFBX05peG8)
+
+The **general** report was generated here and separated by topics: 
+
+[General Report](https://drive.google.com/open?id=1pEJgLzB0yzLiTVzsyOtLM8XYKWnlmAu56UP-4zt5GGc)
 
 
 # ACTS
