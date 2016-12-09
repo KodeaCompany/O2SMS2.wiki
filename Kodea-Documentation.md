@@ -24,7 +24,7 @@ The **configuration management** can be found here: [Kodea - Configuration Manag
 ## QUALITY MODEL
 The **quality model** that will be follow is: [Claramente Quality Model](https://drive.google.com/open?id=0B-ZicVKuMxLbTXpURVU0N2cyR3c)
 
-## PROJECT DESCRIPTION
+# PROJECT DESCRIPTION
 The **project description** is here: [DGT - O2SMS Project](https://drive.google.com/open?id=0B-ZicVKuMxLbLXlmMnlZdHZVcXM)
 
 ## REQUIREMENTS
@@ -68,7 +68,7 @@ changes is linked here: [Complete General Folder Link](https://drive.google.com/
 The **general** report was generated here and separated by topics: [General Report](https://drive.google.com/open?id=1pEJgLzB0yzLiTVzsyOtLM8XYKWnlmAu56UP-4zt5GGc)
 
 
-## Acts
+# ACTS
 These are the **acts of the meetings** we have had to develop the project:
 
 First meeting: [05/11/16 Act](https://drive.google.com/open?id=0B-ZicVKuMxLbVGw2YkFNekkwdU0)
